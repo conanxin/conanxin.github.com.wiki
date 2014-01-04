@@ -12,3 +12,4 @@
 
 7. 简书上["每日阅读笔记"](http://jianshu.io/notebooks/47076/list)记录自己读过的文字
 
+8. [Let’s Learn English@CUMT-BJ](http://cumtbj.sinaapp.com/) 转载英文文章
