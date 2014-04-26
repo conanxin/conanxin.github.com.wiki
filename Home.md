@@ -6,3 +6,4 @@
 - [OpenGL Use in Ubuntu](http://conanxincv.sinaapp.com/project3/) 笔记
 - [Human Computer Interaction](http://conanxincv.sinaapp.com/project4/) 课程笔记
 - [《现代机械设计方法》](http://conanxincv.sinaapp.com/project5/) 笔记
+- [《CAD/CAM技术》](http://conanxincv.sinaapp.com/project7/)笔记
