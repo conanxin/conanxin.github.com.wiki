@@ -1,4 +1,4 @@
-## 主要 ##
+## 主要项目 ##
 
 - [网页版](http://conanxincv.sinaapp.com/)和[手机版](http://conanxincv.sinaapp.com/mobile/cv.htm)个人简历
 - [《工程设计学 学习与实践手册》](工程设计学 学习与实践手册) 笔记
