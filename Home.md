@@ -8,4 +8,3 @@
 - [《现代机械设计方法》](http://conanxincv.sinaapp.com/project5/) 笔记
 - [《CAD/CAM技术》](http://conanxincv.sinaapp.com/project7/)笔记
 - [《设计方法学》](http://conanxincv.sinaapp.com/project8/)笔记
-- [百度](http://www.baidu.com/)
